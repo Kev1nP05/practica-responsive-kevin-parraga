@@ -311,3 +311,97 @@ footer {
     margin-top: auto;
     padding-top: 0.65rem;
 }
+
+/* Tabletas */
+@media (min-width: 768px) and (max-width: 1023px) {
+    .portada {
+        min-height: 32rem;
+    }
+
+    .seccion {
+        padding-block: 3.5rem;
+    }
+
+    .descripcion-foto {
+        height: 17rem;
+    }
+
+    .descripcion {
+        gap: 1.5rem;
+    }
+
+    .descripcion-foto,
+    .descripcion-contenido {
+        flex-basis: calc(50% - 0.75rem);
+    }
+
+    .producto {
+        flex: 0 1 calc((100% - 1.25rem) / 2);
+    }
+}
+
+/* Teléfonos */
+@media (max-width: 767px) {
+    .seccion,
+    .portada nav,
+    .portada-contenido {
+        width: calc(100% - 2rem);
+    }
+
+    .portada {
+        min-height: 30rem;
+        background-position: 58% center;
+    }
+
+    .portada nav {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .portada nav ul {
+        gap: 0.35rem 1rem;
+        font-size: 0.9rem;
+    }
+
+    .portada-contenido {
+        padding-block: 4rem;
+    }
+
+    .seccion {
+        padding-block: 2.5rem;
+    }
+
+    .descripcion,
+    .productos,
+    .contactos {
+        flex-direction: column;
+    }
+
+    .descripcion {
+        align-items: stretch;
+        gap: 1.2rem;
+    }
+
+    .descripcion-foto,
+    .descripcion-contenido,
+    .producto,
+    .medio {
+        flex: 0 1 auto;
+    }
+
+    .descripcion-foto {
+        height: clamp(12rem, 50vw, 20rem);
+    }
+
+    footer {
+        align-items: flex-start;
+        flex-direction: column;
+        padding-inline: 1rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .boton {
+        transition: none;
+    }
+}
