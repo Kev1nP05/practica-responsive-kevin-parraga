@@ -251,3 +251,63 @@ footer {
 footer a {
     color: inherit;
 }
+
+/* Distribución con Flexbox */
+.portada nav,
+.portada nav ul,
+.descripcion,
+.productos,
+.contactos,
+footer {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.portada nav,
+footer {
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.65rem 1.5rem;
+}
+
+.portada nav ul {
+    gap: 0.35rem 1.4rem;
+}
+
+.descripcion {
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.descripcion-foto,
+.descripcion-contenido {
+    flex: 1 1 calc(50% - 1rem);
+    min-width: 0;
+}
+
+.productos,
+.contactos {
+    align-items: stretch;
+    gap: 1.25rem;
+}
+
+.producto,
+.medio {
+    flex: 1 1 calc((100% - 2.5rem) / 3);
+}
+
+.producto,
+.producto-contenido {
+    display: flex;
+    flex-direction: column;
+}
+
+.producto-contenido {
+    flex: 1;
+}
+
+.producto .precio {
+    margin-top: auto;
+    padding-top: 0.65rem;
+}
