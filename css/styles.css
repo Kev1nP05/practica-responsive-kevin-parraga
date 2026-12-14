@@ -239,6 +239,48 @@ img {
     color: var(--texto-secundario);
 }
 
+/* Preguntas frecuentes */
+.preguntas {
+    border-top: 1px solid var(--linea);
+}
+
+.preguntas-lista {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 1rem;
+    margin-top: 1.5rem;
+}
+
+.preguntas details {
+    flex: 1 1 calc((100% - 1rem) / 2);
+    min-width: 0;
+    border: 1px solid var(--linea);
+    border-radius: 0.55rem;
+    background: var(--superficie);
+}
+
+.preguntas summary {
+    padding: 1.05rem 1.25rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.preguntas summary:hover,
+.preguntas details[open] summary {
+    color: var(--acento-oscuro);
+}
+
+.preguntas summary:focus-visible {
+    outline: 2px solid var(--acento-oscuro);
+    outline-offset: 2px;
+}
+
+.preguntas details p {
+    padding: 0 1.25rem 1.05rem;
+    color: var(--texto-secundario);
+}
+
 /* Contacto */
 .contacto {
     border-top: 1px solid var(--linea);
@@ -350,6 +392,14 @@ footer {
 
 /* Tabletas */
 @media (min-width: 768px) and (max-width: 1023px) {
+    .preguntas-lista {
+        gap: 0.75rem;
+    }
+
+    .preguntas details {
+        flex-basis: calc((100% - 0.75rem) / 2);
+    }
+
     .servicio {
         flex-basis: calc((100% - 1.25rem) / 2);
     }
@@ -382,6 +432,16 @@ footer {
 
 /* Teléfonos */
 @media (max-width: 767px) {
+    .preguntas-lista {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.75rem;
+    }
+
+    .preguntas details {
+        flex-basis: auto;
+    }
+
     .servicios-lista {
         flex-direction: column;
         gap: 0.85rem;
