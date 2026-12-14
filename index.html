@@ -3,9 +3,96 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Práctica de diseño responsive</title>
+    <title>Casa Musical | Instrumentos musicales</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&amp;family=Playfair+Display:wght@600;700&amp;display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
+    <header class="portada" id="inicio">
+        <nav aria-label="Navegación principal">
+            <a href="#inicio">Casa Musical</a>
+            <ul>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#productos">Instrumentos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="portada-contenido">
+            <h1>Casa Musical</h1>
+            <p>Encuentra el instrumento con el que empieza tu próxima canción.</p>
+            <a class="boton" href="#productos">Ver instrumentos</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="seccion descripcion" id="nosotros">
+            <img class="descripcion-foto" src="imagenes/portada/tienda.webp" width="1600" height="900" alt="Interior de la tienda con guitarras en exhibición y teclados">
+            <div class="descripcion-contenido">
+                <h2>Una tienda para quienes hacen música</h2>
+                <p>En Casa Musical reunimos instrumentos para tus primeras clases, tus ensayos y tus presentaciones. Cuéntanos qué quieres tocar y te ayudaremos a elegir.</p>
+                <a class="boton" href="#contacto">Habla con nosotros</a>
+            </div>
+        </section>
+
+        <section class="seccion catalogo" id="productos">
+            <h2>Nuestros instrumentos</h2>
+            <div class="productos">
+                <article class="producto">
+                    <img src="imagenes/productos/guitarra.webp" width="800" height="450" alt="Guitarra acústica de madera con cuerdas de acero">
+                    <div class="producto-contenido">
+                        <h3>Guitarra acústica</h3>
+                        <p>Guitarra de cuerdas de acero para acompañar canciones y practicar acordes.</p>
+                        <p class="precio">$129,00</p>
+                    </div>
+                </article>
+                <article class="producto">
+                    <img src="imagenes/productos/teclado.webp" width="800" height="400" alt="Teclado digital negro">
+                    <div class="producto-contenido">
+                        <h3>Teclado digital</h3>
+                        <p>Teclado de 61 teclas con sonidos integrados para practicar y componer.</p>
+                        <p class="precio">$219,00</p>
+                    </div>
+                </article>
+                <article class="producto">
+                    <img src="imagenes/productos/bateria.webp" width="800" height="533" alt="Batería acústica roja con platillos">
+                    <div class="producto-contenido">
+                        <h3>Batería acústica</h3>
+                        <p>Kit compacto con bombo, caja, toms y platillos para ensayos.</p>
+                        <p class="precio">$449,00</p>
+                    </div>
+                </article>
+            </div>
+            <p class="nota">Precios referenciales en dólares estadounidenses.</p>
+        </section>
+
+        <section class="seccion contacto" id="contacto">
+            <h2>Contacto</h2>
+            <p>Datos de ejemplo para el laboratorio.</p>
+            <address class="contactos">
+                <div class="medio">
+                    <img src="imagenes/iconos/ubicacion.svg" width="24" height="24" alt="">
+                    <h3>Ubicación</h3>
+                    <a href="https://www.google.com/maps/search/?api=1&amp;query=Sangolqui%2C+Ecuador">Sangolquí, Ecuador</a>
+                </div>
+                <div class="medio">
+                    <img src="imagenes/iconos/correo.svg" width="24" height="24" alt="">
+                    <h3>Correo</h3>
+                    <a href="mailto:contacto@casamusical.example">contacto@casamusical.example</a>
+                </div>
+                <div class="medio">
+                    <img src="imagenes/iconos/telefono.svg" width="24" height="24" alt="">
+                    <h3>Teléfono</h3>
+                    <a href="tel:+59320000000">+593 2 000 0000</a>
+                </div>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 Casa Musical. Todos los derechos reservados.</p>
+        <a href="#inicio">Volver al inicio</a>
+    </footer>
 </body>
 </html>
