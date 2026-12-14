@@ -1,1 +1,253 @@
-/* Hoja de estilos del sitio. */
+/* Estilos generales */
+:root {
+    --papel: #faf6ee;
+    --superficie: #fffdf8;
+    --tinta: #251c19;
+    --texto-secundario: #624e44;
+    --acento: #9b3f28;
+    --acento-oscuro: #75301f;
+    --linea: #e7dace;
+    --sombra: 0 12px 28px rgb(42 27 18 / 9%);
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: var(--papel);
+    color: var(--tinta);
+    font: 1rem/1.65 "DM Sans", sans-serif;
+}
+
+h1, h2, h3, p {
+    margin: 0;
+}
+
+h1, h2, h3 {
+    font-family: "Playfair Display", Georgia, serif;
+    line-height: 1.12;
+}
+
+h2 {
+    font-size: clamp(1.9rem, 4vw, 3.15rem);
+}
+
+a {
+    color: var(--acento-oscuro);
+    text-underline-offset: 0.22em;
+}
+
+a:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 5px;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+.seccion {
+    width: min(100% - 3rem, 72rem);
+    margin-inline: auto;
+    padding-block: 4.75rem;
+}
+
+.boton {
+    display: inline-block;
+    padding: 0.72rem 1.4rem;
+    border-radius: 0.35rem;
+    background: var(--acento);
+    color: white;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 6px 16px rgb(71 27 18 / 22%);
+    transition: background-color 180ms ease, box-shadow 180ms ease;
+}
+
+.boton:hover {
+    background: var(--acento-oscuro);
+    box-shadow: 0 9px 22px rgb(71 27 18 / 30%);
+}
+
+/* Portada y navegación */
+.portada {
+    height: auto;
+    min-height: 38rem;
+    background-color: #33241b;
+    background-image: linear-gradient(90deg, rgb(22 15 13 / 87%), rgb(22 15 13 / 48%)), url("../imagenes/portada/tienda.webp");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    color: #fffaf4;
+    text-align: left;
+}
+
+.portada nav,
+.portada-contenido {
+    width: min(100% - 3rem, 72rem);
+    margin-inline: auto;
+}
+
+.portada nav {
+    padding-block: 1.15rem;
+    border-bottom: 1px solid rgb(255 250 244 / 34%);
+}
+
+.portada nav > a {
+    font: 700 1.45rem/1.3 "Playfair Display", Georgia, serif;
+}
+
+.portada nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.portada nav a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.portada nav a:hover {
+    text-decoration: underline;
+}
+
+.portada-contenido {
+    padding-block: 6rem;
+}
+
+.portada h1 {
+    font-size: clamp(3rem, 8vw, 7rem);
+}
+
+.portada-contenido p {
+    max-width: 28rem;
+    margin-block: 1rem 1.6rem;
+    font-size: clamp(1.1rem, 2vw, 1.35rem);
+}
+
+/* Descripción */
+.descripcion-foto {
+    width: 100%;
+    height: 21rem;
+    object-fit: cover;
+    border: 1px solid var(--linea);
+    border-radius: 0.55rem;
+}
+
+.descripcion-contenido {
+    text-align: left;
+}
+
+.descripcion p {
+    margin-block: 1rem 1.4rem;
+    color: var(--texto-secundario);
+    font-size: 1.05rem;
+}
+
+/* Catálogo */
+#productos {
+    border-top: 1px solid var(--linea);
+}
+
+.catalogo h2,
+.contacto h2 {
+    margin-bottom: 1.5rem;
+}
+
+.producto {
+    min-width: 0;
+    border: 1px solid var(--linea);
+    border-radius: 0.55rem;
+    overflow: hidden;
+    background: var(--superficie);
+    box-shadow: var(--sombra);
+}
+
+.producto img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+.producto-contenido {
+    padding: 1.3rem;
+}
+
+.producto h3,
+.medio h3 {
+    font-size: 1.3rem;
+}
+
+.producto p {
+    margin-top: 0.65rem;
+    color: var(--texto-secundario);
+}
+
+.producto .precio {
+    color: var(--acento-oscuro);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.nota {
+    margin-top: 1.25rem;
+    color: var(--texto-secundario);
+    font-size: 0.9rem;
+}
+
+/* Contacto */
+.contacto {
+    border-top: 1px solid var(--linea);
+}
+
+.contacto > p {
+    margin-bottom: 1.25rem;
+    color: var(--texto-secundario);
+}
+
+.contactos {
+    font-style: normal;
+}
+
+.medio {
+    min-width: 0;
+    padding: 1.25rem;
+    border: 1px solid var(--linea);
+    border-radius: 0.55rem;
+    background: var(--superficie);
+    text-align: left;
+}
+
+.medio img {
+    width: 1.6rem;
+    height: 1.6rem;
+    margin-bottom: 0.75rem;
+}
+
+.medio h3 {
+    margin-bottom: 0.4rem;
+}
+
+.medio a {
+    overflow-wrap: anywhere;
+}
+
+/* Pie de página */
+footer {
+    padding: 1.55rem max(1.5rem, calc((100% - 72rem) / 2));
+    background: #2e221e;
+    color: #fffaf4;
+    font-size: 0.9rem;
+}
+
+footer a {
+    color: inherit;
+}
