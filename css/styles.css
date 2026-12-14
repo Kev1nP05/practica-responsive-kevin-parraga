@@ -203,6 +203,42 @@ img {
     font-size: 0.9rem;
 }
 
+/* Servicios destacados */
+.servicios {
+    border-top: 1px solid var(--linea);
+}
+
+.seccion-intro {
+    margin-block: 0.85rem 1.5rem;
+    color: var(--texto-secundario);
+}
+
+.servicios-lista {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.servicio {
+    flex: 1 1 calc((100% - 2.5rem) / 3);
+    min-width: 0;
+    padding: 1.35rem;
+    border: 1px solid var(--linea);
+    border-top: 3px solid var(--acento);
+    border-radius: 0.55rem;
+    background: var(--superficie);
+}
+
+.servicio h3 {
+    font-size: 1.3rem;
+}
+
+.servicio p {
+    margin-top: 0.65rem;
+    color: var(--texto-secundario);
+}
+
 /* Contacto */
 .contacto {
     border-top: 1px solid var(--linea);
@@ -314,6 +350,10 @@ footer {
 
 /* Tabletas */
 @media (min-width: 768px) and (max-width: 1023px) {
+    .servicio {
+        flex-basis: calc((100% - 1.25rem) / 2);
+    }
+
     .portada {
         min-height: 32rem;
     }
@@ -342,6 +382,15 @@ footer {
 
 /* Teléfonos */
 @media (max-width: 767px) {
+    .servicios-lista {
+        flex-direction: column;
+        gap: 0.85rem;
+    }
+
+    .servicio {
+        flex-basis: auto;
+    }
+
     .seccion,
     .portada nav,
     .portada-contenido {
